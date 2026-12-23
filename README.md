@@ -1,4 +1,3 @@
 # CONTRAXIS
 CONTRAXIS
-MULTIDIMENSIONAL INTELLIGENCE
-Inteligência multidimensional aplicada.
+ Integrated Intelligence
