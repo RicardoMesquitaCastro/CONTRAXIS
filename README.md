@@ -1,6 +1,14 @@
-# CONTRAXIS
 
-### Multidimensional Intelligence
+<p align="center">
+  <img src="./logo.png" width="400" alt="CONTRAXIS">
+</p>
+
+<h1 align="center">CONTRAXIS</h1>
+<h3 align="center">Multidimensional Intelligence</h3>
+
+---
+
+## Sobre o CONTRAXIS
 
 Plataforma tecnológica de inteligência multidimensional aplicada à investigação, integração do conhecimento, inovação computacional e descoberta de novas conexões.
 
@@ -18,13 +26,15 @@ Plataforma tecnológica de inteligência multidimensional aplicada à investiga�
 
 ## Acesse a plataforma
 
-🌐 https://contraxis-publicacao.onrender.com/
+🌐 [CONTRAXIS — Plataforma Oficial](https://contraxis-publicacao.onrender.com/)
 
 ## Propriedade intelectual
 
 Este repositório possui finalidade institucional e informativa.
 
 Os motores computacionais, algoritmos, metodologias e arquiteturas proprietárias do CONTRAXIS não integram este repositório público.
+
+---
 
 © 2026 CONTRAXIS. Todos os direitos reservados.
 
