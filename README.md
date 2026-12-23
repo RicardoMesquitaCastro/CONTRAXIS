@@ -1,2 +1,4 @@
 # CONTRAXIS
-CONTRAXIS - Soluções Tecnológicas
+CONTRAXIS
+MULTIDIMENSIONAL INTELLIGENCE
+Inteligência multidimensional aplicada.
