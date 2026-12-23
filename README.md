@@ -1,3 +1,2 @@
 # CONTRAXIS
-CONTRAXIS
  Integrated Intelligence
